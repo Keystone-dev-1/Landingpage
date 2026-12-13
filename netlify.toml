@@ -6,6 +6,13 @@
 # Host canonicalization (www vs bare) is handled by Netlify's own
 # domain settings — do NOT add a forced redirect here, it causes a loop.
 
+# Branded auto-update feed -> public GitHub releases repo (above all other rules / any SPA catch-all)
+[[redirects]]
+  from = "/releases/*"
+  to = "https://github.com/Keystone-dev-1/fairwall-releases/releases/latest/download/:splat"
+  status = 302
+  force = true
+
 # Clean URLs: pages are served at /terms, /shadow-ai … (Netlify serves terms.html for /terms).
 # Canonicals, sitemap and internal links all use the extensionless form, so Google never hits a redirect.
 [[redirects]]
