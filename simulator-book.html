@@ -14,10 +14,10 @@
 <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:22px">
 <div style="background:#fff;border:1px solid var(--border-default);border-radius:var(--radius-lg);overflow:hidden;box-shadow:0 12px 34px rgba(8,14,25,.1)">
 <!-- Booking: GoHighLevel calendar "Book a Demo with Fairwall AI" (form first, then slot). Change the URL here, in the button below and in BASE in the script at the bottom. -->
-<iframe id="Zv8Z6EnvWX3wStC8Q6Fs_fw" src="https://api.coffeeshop-launchpad.com/widget/booking/Zv8Z6EnvWX3wStC8Q6Fs" title="Book your Fairwall AI demo" style="width:100%;height:1150px;border:none;display:block"></iframe>
+<iframe id="Zv8Z6EnvWX3wStC8Q6Fs_fw" src="https://api.leadconnectorhq.com/widget/bookings/book-a-demo-with-fairwall-ai" title="Book your Fairwall AI demo" style="width:100%;height:1150px;border:none;display:block"></iframe>
 </div>
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">
-<a id="bookLink" href="https://api.coffeeshop-launchpad.com/widget/booking/Zv8Z6EnvWX3wStC8Q6Fs" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:12px;background:var(--navy-950);color:#fff;font-weight:600;text-decoration:none">Open the booking page in a new tab ↗</a>
+<a id="bookLink" href="https://api.leadconnectorhq.com/widget/bookings/book-a-demo-with-fairwall-ai" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:12px;background:var(--navy-950);color:#fff;font-weight:600;text-decoration:none">Open the booking page in a new tab ↗</a>
 <span style="font-size:13px;color:var(--text-tertiary)">Form not loading? Use the button.</span>
 </div>
 </div>
@@ -31,7 +31,7 @@
 /* Hand the simulator results to the GHL form as URL parameters (hidden fields with matching
    query keys pick them up). Values come from sessionStorage, never from this page's own URL. */
 (function(){
-  var BASE='https://api.coffeeshop-launchpad.com/widget/booking/Zv8Z6EnvWX3wStC8Q6Fs';
+  var BASE='https://api.leadconnectorhq.com/widget/bookings/book-a-demo-with-fairwall-ai';
   var d=null; try{d=JSON.parse(sessionStorage.getItem('fw_sim')||'null')}catch(e){}
   if(!d) return;
   var q=new URLSearchParams(); Object.keys(d).forEach(function(k){ q.set(k,d[k]); });
