@@ -75,7 +75,8 @@ ul.pv{padding-left:20px;margin:0 0 12px}
 <ul class="pv">
 <li><strong>Konto und Lizenz.</strong> Für Anmeldung und Lizenzprüfung verarbeiten wir Name, geschäftliche E-Mail-Adresse, Unternehmen, Lizenzschlüssel, Lizenzstatus und Zeitpunkt der Prüfung. Die Lizenzprüfung läuft über unsere Cloud bei <strong>Microsoft Azure</strong> (Microsoft Ireland Operations Limited, Dublin), Rechenzentren in der EU. Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</li>
 <li><strong>Software-Updates.</strong> Die Software prüft auf neue Versionen und lädt signierte Updates herunter. Dabei werden technisch Ihre IP-Adresse und Daten der Anfrage übermittelt. Inhalte oder Nutzungsdaten werden nicht übertragen. Rechtsgrundlage: berechtigtes Interesse an sicherer, aktueller Software (Art. 6 Abs. 1 lit. f DSGVO).</li>
-<li><strong>Dashboard und Audit-Protokolle.</strong> Unternehmenskunden können das Dashboard auf eigenen Servern betreiben; dann erhalten wir keine dieser Daten. Wählen Kunden das von uns gehostete Dashboard, speichern wir die Protokolldaten in unserer Microsoft-Azure-Cloud in der EU. Die Protokolle enthalten nur Zähler je Platzhalter-Kategorie (z. B. Name, E-Mail-Adresse, IBAN), den verwendeten Browser, das KI-Tool und die Angabe Ja/Nein, ob ein Dokument hochgeladen wurde. Sie enthalten <strong>keine</strong> Prompt-Inhalte und <strong>keine</strong> Originalwerte. Für diese Verarbeitung sind wir Auftragsverarbeiter unseres Kunden; es gilt ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.</li>
+<li><strong>Lokales Dashboard.</strong> Auf jedem Computer protokolliert die Software jedes Schutzereignis mit forensischer ID, Zeitstempel und Latenzwert. Dieser Audit-Trail wird ausschließlich auf dem jeweiligen Computer gespeichert und dort durchsucht und heruntergeladen. Er wird nie an uns oder an einen zentralen Server übertragen.</li>
+<li><strong>Zentrales Dashboard (optional).</strong> Unternehmenskunden können eine Gesamtansicht über alle Computer nutzen, betrieben auf eigenen Servern oder in unserer Microsoft-Azure-Cloud in der EU. Sie enthält nur eine Zusammenfassung: Zähler je Platzhalter-Kategorie (z. B. Name, E-Mail-Adresse, IBAN), den verwendeten Browser und das KI-Tool, die Angabe Ja/Nein, ob ein Dokument hochgeladen wurde, sowie die Gesamtzahl der Sitzungen und Prompts. Diese Zusammenfassung ist keinen einzelnen Nutzern zuordenbar und enthält <strong>keine</strong> Prompt-Inhalte, <strong>keine</strong> Originalwerte und keine forensischen Einzelprotokolle. Betreibt der Kunde das Dashboard selbst, erhalten wir keine dieser Daten. Soweit wir beim gehosteten Dashboard personenbezogene Daten im Auftrag verarbeiten (etwa Administratorkonten), geschieht das als Auftragsverarbeiter auf Grundlage eines Auftragsverarbeitungsvertrags nach Art. 28 DSGVO.</li>
 </ul>
 <p>Unsere Software wird über Microsoft Azure digital signiert, damit Sie die Echtheit jeder Version prüfen können. Dabei werden keine Kundendaten verarbeitet.</p>
 
@@ -93,7 +94,7 @@ ul.pv{padding-left:20px;margin:0 0 12px}
 <tr><td>HighLevel (LeadConnector)</td><td>Terminbuchung, Formulare, CRM</td><td>USA · Standardvertragsklauseln</td></tr>
 <tr><td>Ultimo Bots</td><td>Chat-Assistent, erst nach Klick</td><td>Schweiz · Angemessenheitsbeschluss</td></tr>
 <tr><td>Google Maps</td><td>Standortkarte im Footer</td><td>Irland, ggf. USA · Data Privacy Framework</td></tr>
-<tr><td>Microsoft Azure</td><td>Lizenzprüfung, gehostetes Dashboard, Code-Signatur</td><td>EU</td></tr>
+<tr><td>Microsoft Azure</td><td>Lizenzprüfung, gehostetes zentrales Dashboard, Code-Signatur</td><td>EU</td></tr>
 <tr><td>Stripe</td><td>Zahlungsabwicklung</td><td>Irland</td></tr>
 <tr><td>Google Workspace</td><td>E-Mail und Dokumente</td><td>Irland, ggf. USA · Data Privacy Framework</td></tr>
 </table></div>
@@ -166,7 +167,8 @@ ul.pv{padding-left:20px;margin:0 0 12px}
 <ul class="pv">
 <li><strong>Account and licence.</strong> For sign-in and licence checks we process name, business email address, company, licence key, licence status and time of the check. Licence checks run on our cloud at <strong>Microsoft Azure</strong> (Microsoft Ireland Operations Limited, Dublin), in EU data centres. Legal basis: performance of a contract (Art. 6(1)(b) GDPR).</li>
 <li><strong>Software updates.</strong> The software checks for new versions and downloads signed updates. This technically transmits your IP address and request data. No content or usage data is sent. Legal basis: legitimate interest in secure, up-to-date software (Art. 6(1)(f) GDPR).</li>
-<li><strong>Dashboard and audit logs.</strong> Corporate customers can run the dashboard on their own servers, in which case we receive none of this data. If a customer chooses the dashboard hosted by us, we store the log data in our Microsoft Azure cloud in the EU. The logs contain only counters per placeholder category (for example name, email address, IBAN), the browser used, the AI tool and a yes/no for whether a document was uploaded. They contain <strong>no</strong> prompt content and <strong>no</strong> original values. For this processing we act as our customer's processor under a data processing agreement (Art. 28 GDPR).</li>
+<li><strong>Local dashboard.</strong> On every computer, the software logs each protection event with a forensic ID, a timestamp and a latency figure. This audit trail is stored only on that computer, where it can be searched and downloaded. It is never sent to us or to a central server.</li>
+<li><strong>Central dashboard (optional).</strong> Corporate customers can use an overall view across all computers, run on their own servers or in our Microsoft Azure cloud in the EU. It contains a summary only: counts per placeholder category (for example name, email address, IBAN), the browser and AI tool used, a yes/no for whether a document was uploaded, and the total number of sessions and prompts. This summary cannot be linked to individual users and contains <strong>no</strong> prompt content, <strong>no</strong> original values and no individual forensic records. If the customer runs the dashboard itself, we receive none of this data. Where we process personal data on the customer's behalf for the hosted dashboard (such as administrator accounts), we do so as a processor under a data processing agreement (Art. 28 GDPR).</li>
 </ul>
 <p>Our software is digitally signed via Microsoft Azure so you can verify that each version is genuine. No customer data is processed for this.</p>
 
@@ -184,7 +186,7 @@ ul.pv{padding-left:20px;margin:0 0 12px}
 <tr><td>HighLevel (LeadConnector)</td><td>Booking, forms, CRM</td><td>USA · SCCs</td></tr>
 <tr><td>Ultimo Bots</td><td>Chat assistant, after click only</td><td>Switzerland · adequacy decision</td></tr>
 <tr><td>Google Maps</td><td>Location map in footer</td><td>Ireland, possibly USA · Data Privacy Framework</td></tr>
-<tr><td>Microsoft Azure</td><td>Licence checks, hosted dashboard, code signing</td><td>EU</td></tr>
+<tr><td>Microsoft Azure</td><td>Licence checks, hosted central dashboard, code signing</td><td>EU</td></tr>
 <tr><td>Stripe</td><td>Payments</td><td>Ireland</td></tr>
 <tr><td>Google Workspace</td><td>Email and documents</td><td>Ireland, possibly USA · Data Privacy Framework</td></tr>
 </table></div>

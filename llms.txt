@@ -7,7 +7,9 @@ Fairwall AI is a brand and product of Data Dynamics AI FlexCo, Biraghigasse 33, 
 ## What it does
 - Detects names, emails, phone numbers, national IDs, financial figures, addresses, secrets and API keys as they are typed.
 - Redaction is reversible: placeholders are mapped locally, and the real values are restored in the AI reply.
-- Every protection event is logged with a forensic ID, timestamp and latency figure, searchable and downloadable.
+- Local dashboard (on every computer): every protection event is logged with a forensic ID, timestamp and latency figure, searchable and downloadable, and never leaves that computer.
+- Central dashboard (optional, EU cloud on Microsoft Azure or the customer's own servers): only an anonymous summary across all computers — counts per placeholder category, browser, AI tool, document uploaded yes/no, total sessions and prompts. Not linked to individual users, no content.
+- Security & Trust page: https://www.fairwall.ai/security · Privacy policy: https://www.fairwall.ai/privacy
 - Typical latency overhead: ~68ms. A 100% local / air-gapped option is available.
 - Built for GDPR, HIPAA and PCI-DSS workflows. EU-based company, EU data residency.
 
