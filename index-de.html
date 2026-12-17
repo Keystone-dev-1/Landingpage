@@ -11,8 +11,6 @@
 <link rel="alternate" hreflang="en" href="https://www.fairwall.ai/">
 <link rel="alternate" hreflang="de" href="https://www.fairwall.ai/de">
 <link rel="alternate" hreflang="x-default" href="https://www.fairwall.ai/">
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="preload" as="image" href="./assets/hero-shield.png">
 <link rel="icon" href="./assets/logo-mark-new.png">
 <meta property="og:type" content="website">
@@ -30,7 +28,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.fairwall.ai/#org","name":"Fairwall AI","url":"https://www.fairwall.ai/","logo":"https://www.fairwall.ai/assets/og-image.png","email":"juan@ddynamics.ai","telephone":"+43 660 376 0055","parentOrganization":{"@type":"Organization","name":"Data Dynamics AI FlexCo","url":"https://www.ddynamics.ai"},"address":{"@type":"PostalAddress","streetAddress":"Biraghigasse 33","postalCode":"1130","addressLocality":"Vienna","addressCountry":"AT"}},{"@type":"WebSite","@id":"https://www.fairwall.ai/#site","url":"https://www.fairwall.ai/","name":"Fairwall AI","publisher":{"@id":"https://www.fairwall.ai/#org"},"inLanguage":"de"},{"@type":"SoftwareApplication","name":"Fairwall AI","applicationCategory":"SecurityApplication","operatingSystem":"Windows, macOS, Chrome, Edge","description":"Privacy layer that detects and redacts sensitive data locally before prompts reach a cloud AI service, and restores it in the reply.","publisher":{"@id":"https://www.fairwall.ai/#org"},"offers":{"@type":"Offer","price":"8.50","priceCurrency":"EUR"}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Was ist Fairwall AI?","acceptedAnswer":{"@type":"Answer","text":"Fairwall AI ist eine Privatsphäre-Schicht für die KI-Nutzung. Sensible Daten werden auf deinem Gerät erkannt und geschwärzt, bevor ein Prompt ein Cloud-KI-Tool wie ChatGPT, Claude oder Gemini erreicht. In der Antwort werden die echten Werte wieder eingesetzt, damit sie nutzbar bleibt."}},{"@type":"Question","name":"Verlassen meine Daten mein Gerät?","acceptedAnswer":{"@type":"Answer","text":"Nein. Erkennung, Redaktion und Wiederherstellung laufen lokal. Die Zuordnung zwischen Platzhalter und echtem Wert verlässt dein Gerät nie. Nichts gesendet. Nichts gespeichert. Nichts riskiert."}},{"@type":"Question","name":"Mit welchen KI-Tools funktioniert es?","acceptedAnswer":{"@type":"Answer","text":"Mit jedem KI-Tool im Browser über das Browser-Plug-in. Lokale Anwendungen deckt die Desktop-Proxy-Schicht ab, Automatisierungen laufen über eigens gebaute n8n-Nodes."}},{"@type":"Question","name":"Ist Fairwall AI DSGVO-konform?","acceptedAnswer":{"@type":"Answer","text":"Es ist für DSGVO-, HIPAA- und PCI-DSS-Abläufe gebaut. Jedes Schutzereignis wird mit forensischer ID, Zeitstempel und Latenzwert protokolliert, und der komplette Audit-Trail lässt sich durchsuchen und herunterladen. Fairwall AI ist ein Produkt der Data Dynamics AI FlexCo in Wien, Österreich; die Daten bleiben in der EU."}},{"@type":"Question","name":"Was kostet Fairwall AI?","acceptedAnswer":{"@type":"Answer","text":"Einzelpläne starten bei 8,50 € pro Monat bei jährlicher Zahlung (30 % Rabatt auf den Monatspreis von 12 €), mit 15 Tagen kostenlos. Rollouts für Unternehmen und KI-Agenturen werden pro Deployment kalkuliert — buche eine Demo, wir klären es im Gespräch."}},{"@type":"Question","name":"Bremst es meine KI aus?","acceptedAnswer":{"@type":"Answer","text":"Der typische Latenz-Overhead liegt bei rund 68 Millisekunden, im Alltag ist die Verzögerung also nicht spürbar."}},{"@type":"Question","name":"Lässt sich die Schwärzung rückgängig machen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Redaktion ist von Grund auf umkehrbar: Platzhalter werden lokal zugeordnet und die echten Werte automatisch wieder in die KI-Antwort eingesetzt."}}]}</script>
 <script>window.SITE_LANG='de'</script>
-<script src="./analytics.js"></script>
+<script src="./analytics.js"></script><script src="/consent.js"></script>
 
 <link rel="stylesheet" href="styles.css">
 <style>
@@ -226,7 +224,7 @@ nav.top .navr{gap:10px}nav.top .navr .btn{padding:0 14px}
 <body>
 <nav class="top" id="nav"><div class="wrap">
 <a class="logo" href="#"><img src="assets/logo-mark-new.png" alt=""><span>F<span class="g">ai</span>rwall <span class="g">AI</span></span></a>
-<div class="links" id="navlinks"><a href="#try">Ausprobieren</a><a href="#why">Warum</a><a href="#pricing">Preise</a><a href="#faq">FAQ</a><a href="/simulator">Simulator</a><a class="mo" href="/">English</a></div>
+<div class="links" id="navlinks"><a href="#try">Ausprobieren</a><a href="#why">Warum</a><a href="#pricing">Preise</a><a href="#faq">FAQ</a><a href="/simulator">Simulator</a><a href="/de/security">Sicherheit</a><a class="mo" href="/">English</a></div>
 <div class="navr"><a class="lang" href="/">DE / EN</a><a class="btn btn-n" href="#book">Demo buchen</a><button class="mtog" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button></div>
 </div></nav>
 <main>
@@ -290,9 +288,9 @@ nav.top .navr{gap:10px}nav.top .navr .btn{padding:0 14px}
 <section class="s" style="padding-top:0"><div class="wrap">
 <div class="sh"><h2 class="disp h2 rv">Roadmap.</h2><p class="rv">Was fertig ist, was als Nächstes kommt.</p></div>
 <div class="road rv">
-<div><div class="w">Ausgeliefert</div><h3>Jetzt</h3><ul><li>Desktop-App + Plug-in</li><li>Engine für Text-Schwärzung</li><li>Forensischer Audit-Trail</li></ul></div>
-<div><div class="w">Q4 2026</div><h3>Als Nächstes</h3><ul><li>Unternehmens-Dashboard</li><li>n8n-Workflow-Node</li><li>Proxy-Ebene für lokale Apps</li><li>Weniger Installationsaufwand</li></ul></div>
-<div><div class="w">2027</div><h3>Später</h3><ul><li>PDF- &amp; Audio-Schwärzung</li><li>Bild-/Video-Schwärzung</li><li>SOC-2-Zertifizierung</li><li>On-Premises-Hardware</li></ul></div>
+<div><div class="w">Ausgeliefert</div><h3>Jetzt</h3><ul><li>Desktop-App + Plug-in</li><li>Engine für Text-Schwärzung</li><li>Forensischer Audit-Trail</li><li>Datenschutz- &amp; Sicherheitskonzept (TOMs)</li></ul></div>
+<div><div class="w">Q4 2026</div><h3>Als Nächstes</h3><ul><li>Unternehmens-Dashboard</li><li>n8n-Workflow-Node</li><li>Proxy-Ebene für lokale Apps</li><li>Weniger Installationsaufwand</li><li>Unabhängiger Penetrationstest</li></ul></div>
+<div><div class="w">2027</div><h3>Später</h3><ul><li>PDF- &amp; Audio-Schwärzung</li><li>Bild-/Video-Schwärzung</li><li>ISMS nach ISO 27001 (begonnen)</li><li>SOC-2-Zertifizierung</li><li>On-Premises-Hardware</li></ul></div>
 </div>
 </div></section>
 
@@ -315,24 +313,24 @@ nav.top .navr{gap:10px}nav.top .navr .btn{padding:0 14px}
 <div><a class="logo" href="#" style="color:var(--white)!important"><img src="assets/logo-mark-new.png" alt=""><span>F<span class="g">ai</span>rwall <span class="g">AI</span></span></a><p style="margin:16px 0 0;line-height:1.55;max-width:260px">Privatsphäre im Zeitalter der KI. Ein Produkt der Data Dynamics AI FlexCo.</p></div>
 <div><h4>Produkt</h4><ul><li><a href="#try">Ausprobieren</a></li><li><a href="#why">Warum Fairwall AI</a></li><li><a href="#pricing">Preise</a></li><li><a href="#faq">FAQ</a></li><li><a href="#book">Demo buchen</a></li></ul></div>
 <div><h4>Insights</h4><ul><li><a href="/insights">Alle Artikel</a></li><li><a href="/gdpr-chatgpt">GDPR &amp; ChatGPT</a></li><li><a href="/shadow-ai">Shadow AI</a></li><li><a href="/stop-data-leaks-ai">Stop data leaks to AI</a></li><li><a href="/pii-redaction-explained">PII redaction explained</a></li><li><a href="/ai-privacy-for-agencies">AI privacy for agencies</a></li></ul></div>
-<div><h4>Unternehmen</h4><ul><li><a href="/impressum">Impressum</a></li><li><a href="/terms">AGB</a></li><li><a href="#" onclick="window.openCookieSettings&amp;&amp;window.openCookieSettings();return false">Cookie-Einstellungen</a></li><li><a href="/">English</a></li></ul></div>
+<div><h4>Unternehmen</h4><ul><li><a href="/impressum">Impressum</a></li><li><a href="/terms">AGB</a></li><li><a href="/privacy#de">Datenschutzerklärung</a></li><li><a href="/de/security">Security &amp; Trust</a></li><li><a href="#" onclick="window.openCookieSettings&amp;&amp;window.openCookieSettings();return false">Cookie-Einstellungen</a></li><li><a href="/">English</a></li></ul></div>
 <div><h4>Büro</h4><div class="fmap"><iframe title="Fairwall AI Büro" loading="lazy" src="https://maps.google.com/maps?q=Biraghigasse%2033%2C%201130%20Wien&amp;z=15&amp;output=embed"></iframe></div><p style="margin:12px 0 0;line-height:1.5">Biraghigasse 33, 1130 Wien, Österreich</p></div>
 </div>
 <div class="fbot"><span>© 2026 F<span class="g">ai</span>rwall <span class="g">AI</span> · Data Dynamics AI FlexCo, Vienna</span><a href="mailto:juan@ddynamics.ai">juan@ddynamics.ai</a></div>
 </div></footer>
 <div id="widgets-root"></div>
 
-<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="/vendor/react.production.min.js"></script>
+<script src="/vendor/react-dom.production.min.js"></script>
+<script src="/vendor/babel.min.js"></script>
 <script src="_ds_bundle.js"></script>
 <script src="i18n.js"></script>
 <script type="text/babel" src="Brand.jsx"></script>
 <script type="text/babel" src="ProductTour.jsx"></script>
-<script type="text/babel" src="CookieConsent.jsx"></script>
+
 <script type="text/babel" src="ChatWidget.jsx"></script>
 <script type="text/babel">ReactDOM.createRoot(document.getElementById('tour-root')).render(<ProductTour/>);
-ReactDOM.createRoot(document.getElementById('widgets-root')).render(<><ChatWidget/><CookieConsent/></>);</script>
+ReactDOM.createRoot(document.getElementById('widgets-root')).render(<ChatWidget/>);</script>
 <script src="engine.js"></script>
 <script>
 const $=s=>document.querySelector(s);

@@ -18,7 +18,10 @@ Netlify is linked to this repo's `main` branch.
 | `index.html` | English homepage — loads all section components |
 | `index-de.html` | German homepage, served at `/de` |
 | `engine.js` | Homepage demo + interactions |
-| `*.jsx` | Brand, ProductTour, CookieConsent, ChatWidget — rendered in-browser via Babel |
+| `*.jsx` | Brand, ProductTour, ChatWidget — rendered in-browser via Babel (React + Babel self-hosted in `vendor/`) |
+| `consent.js` | Cookie consent manager on every page; `analytics.js` loads GA4 only after consent |
+| `privacy.html` | Privacy policy (DE/EN), `/privacy` |
+| `security.html`, `security-de.html`, `security.css` | Security & Trust, `/security` and `/de/security` |
 | `styles.css` | Design-system tokens and base styles |
 | `responsive.css` | Mobile and tablet overrides |
 | `article.css`, `legal.css` | Insights articles, legal pages |

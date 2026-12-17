@@ -11,6 +11,9 @@
 <url><loc>https://www.fairwall.ai/ai-privacy-for-agencies</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.fairwall.ai/book-demo</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.fairwall.ai/contact</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://www.fairwall.ai/security</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="en" href="https://www.fairwall.ai/security"/><xhtml:link rel="alternate" hreflang="de" href="https://www.fairwall.ai/de/security"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.fairwall.ai/security"/></url>
+<url><loc>https://www.fairwall.ai/de/security</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="en" href="https://www.fairwall.ai/security"/><xhtml:link rel="alternate" hreflang="de" href="https://www.fairwall.ai/de/security"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.fairwall.ai/security"/></url>
+<url><loc>https://www.fairwall.ai/privacy</loc><lastmod>2026-12-17</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 <url><loc>https://www.fairwall.ai/impressum</loc><lastmod>2026-10-07</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 <url><loc>https://www.fairwall.ai/terms</loc><lastmod>2026-10-07</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>

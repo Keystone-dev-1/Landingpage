@@ -4,6 +4,11 @@
 /simulator/book/  /simulator-book.html   200
 /simulator/       /simulator.html        200
 /simulator        /simulator.html        200
+/de/security     /security-de.html   200
+/de/security/    /security-de.html   200
+/security-de     /de/security        301
+/datenschutz     /privacy            301
+/sicherheit      /de/security        301
 /en            /index.html      200
 /demo          /book-demo.html  301
 /pricing       /#pricing        301
