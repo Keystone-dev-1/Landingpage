@@ -156,7 +156,7 @@ const DESCRIPTIONS_FALLBACK = {
   'Detection Engines & Rules':'Detection Engines & Rules: define which detection engines are running, set your detection rules, and see an overview of the ones currently active.',
   'API Keys':'API Keys: connect nodes and n8n workflows seamlessly.',
   'Projects':'Projects: separate and organize your users and exchanges.',
-  'Forensic Audit Trail':'Forensic Audit Trail: search through past audits.'
+  'Forensic Audit Trail':'Forensic Audit Trail: search through past audits, stored only on this computer.'
 };
 function ProductTour(){
   const T = window.t('tour');

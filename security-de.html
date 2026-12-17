@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security &amp; Trust — wie Fairwall AI sensible Daten auf dem Gerät hält</title>
+<meta name="description" content="Wie Fairwall AI Schritt für Schritt arbeitet, was das Gerät verlässt und was nie, welche Sicherheitsmaßnahmen bestehen, und unsere Roadmap: Penetrationstest und ISO 27001.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#080e19">
+<link rel="canonical" href="https://www.fairwall.ai/de/security">
+<link rel="alternate" hreflang="en" href="https://www.fairwall.ai/security">
+<link rel="alternate" hreflang="de" href="https://www.fairwall.ai/de/security">
+<link rel="alternate" hreflang="x-default" href="https://www.fairwall.ai/security">
+<link rel="icon" href="/assets/logo-mark-new.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fairwall AI">
+<meta property="og:url" content="https://www.fairwall.ai/de/security">
+<meta property="og:title" content="Security &amp; Trust — wie Fairwall AI sensible Daten auf dem Gerät hält">
+<meta property="og:description" content="Wie Fairwall AI Schritt für Schritt arbeitet, was das Gerät verlässt und was nie, welche Sicherheitsmaßnahmen bestehen, und unsere Roadmap: Penetrationstest und ISO 27001.">
+<meta property="og:image" content="https://www.fairwall.ai/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.fairwall.ai/assets/og-image.png">
+<script>window.SITE_LANG='de'</script>
+<script src="/analytics.js"></script><script src="/consent.js"></script>
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/security.css">
+</head>
+<body>
+
+<nav class="top" id="nav"><div class="wrap">
+<a class="logo" href="/de"><img src="/assets/logo-mark-new.png" alt=""><span>F<span class="g">ai</span>rwall <span class="g">AI</span></span></a>
+<div class="links" id="navlinks"><a href="/de#why">Warum</a><a href="/de#pricing">Preise</a><a href="/simulator">Simulator</a><a href="/de/security" class="cur" aria-current="page">Sicherheit</a><a class="mo" href="/security">English</a></div>
+<div class="navr"><a class="lang" href="/security">DE / EN</a><a class="btn btn-n" href="/book-demo">Demo buchen</a><button class="mtog" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span></button></div>
+</div></nav>
+
+<main>
+<header class="hero"><div class="wrap">
+<div class="over">Security &amp; Trust</div>
+<h1 class="disp">Sensible Daten<br>bleiben <span class="g">auf dem Gerät.</span></h1>
+<p class="lead">Fairwall AI ist ein Sicherheitsversprechen: Sensible Informationen verlassen das Endgerät der Mitarbeitenden nicht. Diese Seite zeigt Schritt für Schritt, wie der Ablauf funktioniert, was das Gerät verlässt und wie wir das Versprechen überprüfbar machen.</p>
+<div class="ctas"><a class="btn btn-n" href="#flow">Zum Ablauf</a><a class="btn btn-o" href="/privacy#de">Datenschutzerklärung lesen</a></div>
+<div class="facts"><div><b>0</b><span>Prompt-Inhalte oder Originalwerte erreichen Fairwall AI</span></div><div><b>Lokal</b><span>Platzhalter-Zuordnung, nur auf dem Gerät gespeichert</span></div><div><b>EU oder On-Prem</b><span>zentrales Dashboard in unserer Azure-EU-Cloud oder auf Ihren Servern</span></div><div><b>Anonym</b><span>zentrales Dashboard: nur Zusammenfassung, keinem Nutzer zuordenbar</span></div></div>
+</div></header>
+
+<section class="s" id="flow" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><div class="over">Der Browser-Prozess</div><h2 class="disp h2" style="margin-top:16px">Vier Schritte.<br>Zwei bleiben lokal.</h2></div><p>So läuft es ab, wenn Mitarbeitende ein KI-Tool im Browser mit dem Fairwall-AI-Plug-in nutzen.</p></div>
+<div class="flowwrap">
+<ol class="flow"><li class="step local"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><div><div class="n">01<span class="where dev"><i></i>Auf dem Gerät</span></div><h3>Mitarbeiter formuliert einen Prompt</h3><p>Beispiel: Kundenname, E-Mail-Adresse, IBAN oder Personalinformationen.</p><div class="ex"><span class="chip red">Anna Berger</span><span class="chip red">anna.berger@kunde.at</span><span class="chip red">AT61 1904 3002 3457 3201</span></div></div></li><li class="arrow" aria-hidden="true"><span>↓</span></li><li class="step local"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></svg></div><div><div class="n">02<span class="where dev"><i></i>Auf dem Gerät</span></div><h3>Fairwall AI erkennt sensible Daten lokal</h3><p>Erkennung und Ersetzung durch Platzhalter auf dem Gerät. Die Mitarbeitenden sehen, was gefunden wurde, und entscheiden selbst.</p><div class="ex"><span class="chip tok">[NAME_1]</span><span class="chip tok">[EMAIL_1]</span><span class="chip tok">[IBAN_1]</span></div></div></li><li class="boundary" aria-hidden="true">— Gerätegrenze · <b>nur der bereinigte Prompt geht hinaus</b></li><li class="step"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.7 4.7 0 0 0 7 18.5z"/></svg></div><div><div class="n">03<span class="where cloud"><i></i>KI-Anbieter</span></div><h3>Bereinigter Prompt geht an den KI-Anbieter</h3><p>Zum Beispiel ChatGPT, Claude, Gemini, Copilot oder Perplexity. Der Anbieter sieht nur Platzhalter.</p></div></li><li class="arrow" aria-hidden="true"><span>↓</span></li><li class="step local"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 3.5V8h4.5"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20.5V16h-4.5"/></svg></div><div><div class="n">04<span class="where dev"><i></i>Auf dem Gerät</span></div><h3>Originalwerte werden lokal wiederhergestellt</h3><p>Die Platzhalter in der Antwort werden auf dem Gerät zurückgetauscht. Die Antwort bleibt für den Nutzer verwendbar.</p></div></li></ol>
+<div class="explain">
+<h3>Warum das wichtig ist</h3>
+<p>Die Tabelle, die jeden Platzhalter dem echten Wert zuordnet, entsteht auf dem Gerät und bleibt dort. Sie wird nie hochgeladen. Weder der KI-Anbieter noch Fairwall AI können die Platzhalter zurückübersetzen.</p><p>Fairwall AI ist kein Proxy in der Cloud: Der bereinigte Prompt geht direkt vom Browser zum KI-Anbieter. Wir sind nicht im Datenweg.</p>
+<div class="box"><h4>Was der KI-Anbieter erhält</h4><ul><li>„Formuliere eine Zahlungserinnerung an [NAME_1] ([EMAIL_1]) zur offenen Rechnung, zahlbar auf [IBAN_1].“</li></ul></div>
+<div class="box"><h4>Was Fairwall AI erhält</h4><ul><li>Nichts aus diesem Gespräch: kein Prompt, keine Antwort, keine Originalwerte, keine Zuordnung. Nutzt Ihr Unternehmen unser gehostetes zentrales Dashboard, erhöht es dort nur die Zähler, etwa +1 Prompt, +1 Name, +1 E-Mail, +1 IBAN.</li></ul></div>
+</div>
+</div>
+</div></section>
+
+<section class="s" id="dashboards" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><div class="over">Zwei Dashboards</div><h2 class="disp h2" style="margin-top:16px">Nachweis lokal.<br>Überblick <span class="g">zentral.</span></h2></div><p>Fairwall AI hat zwei Dashboards mit zwei verschiedenen Aufgaben. Nur eines davon verlässt jemals den Computer, und es enthält keine Details.</p></div>
+<div class="need"><div class="card dash local"><span class="tag">Auf jedem Computer</span><h3>Lokales Dashboard</h3><p class="dl">Jedes Schutzereignis wird mit forensischer ID, Zeitstempel und Latenzwert protokolliert. Der komplette Audit-Trail lässt sich durchsuchen und herunterladen.</p><ul><li>Nur auf diesem Computer gespeichert</li><li>Wird nie hochgeladen, weder zu uns noch auf einen zentralen Server</li><li>Für den Nutzer oder die IT mit Zugriff auf dieses Gerät</li></ul></div><div class="card dash central"><span class="tag">Cloud (EU) oder Ihre Server</span><h3>Zentrales Dashboard</h3><p class="dl">Zusammenfassung und Gesamtansicht über alle Computer im Unternehmen. Kein einzelnes Ereignis, kein einzelner Nutzer.</p><ul><li>Zähler je Platzhalter-Kategorie: Name, E-Mail, IBAN …</li><li>Verwendeter Browser und KI-Tool</li><li>Dokument hochgeladen: Ja / Nein</li><li>Gesamtzahl der Sitzungen und Prompts</li><li>Keinen einzelnen Nutzern zuordenbar. Keine Inhalte, keine Originalwerte</li></ul></div></div>
+</div></section>
+
+<section class="s dk" id="data"><div class="wrap">
+<div class="sh"><div><div class="over">Datenfluss</div><h2 class="disp h2" style="margin-top:16px">Was das Gerät verlässt.<br>Und was <span class="g">nicht.</span></h2></div><p>Alles, was die Software sendet, in einer Tabelle. Was hier nicht steht, bleibt auf dem Gerät.</p></div>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Daten</th><th>Verlässt das Gerät?</th><th>Wohin</th></tr></thead><tbody><tr><td>Prompt-Text mit sensiblen Werten</td><td><span class="no">Nie</span></td><td>Bleibt auf dem Gerät.</td></tr><tr><td>Platzhalter-Zuordnung</td><td><span class="no">Nie</span></td><td>Nur lokal gespeichert. Wird für die Wiederherstellung der Antwort gebraucht.</td></tr><tr><td>Bereinigter Prompt (nur Platzhalter)</td><td><span class="yes">Ja</span></td><td>Direkt an den von Ihnen gewählten KI-Anbieter. Nicht über Fairwall AI.</td></tr><tr><td>Lizenzprüfung</td><td><span class="yes">Ja</span></td><td>Fairwall-AI-Cloud auf Microsoft Azure (EU): Konto, Lizenzschlüssel, Status. Keine Inhalte.</td></tr><tr><td>Lokaler Audit-Trail (Forensik-ID, Zeitstempel, Latenz)</td><td><span class="no">Nie</span></td><td>Bleibt im lokalen Dashboard auf diesem Computer. Dort durchsuchbar und herunterladbar, wird nie hochgeladen.</td></tr><tr><td>Zusammenfassung im zentralen Dashboard</td><td><span class="yes">Nur wenn Sie das zentrale Dashboard nutzen</span></td><td>Ihre eigenen Server oder unsere Azure-Cloud in der EU. Zähler je Platzhalter-Kategorie (Name, E-Mail, IBAN …), Browser, KI-Tool, Dokument hochgeladen Ja/Nein, Gesamtzahl der Sitzungen und Prompts. Keinen einzelnen Nutzern zuordenbar. Keine Inhalte, keine Originalwerte.</td></tr><tr><td>Software-Updates</td><td><span class="yes">Nur Download</span></td><td>Signierte Versionen. Ihr Gerät stellt eine normale Download-Anfrage. Keine Inhalte, keine Nutzungsdaten.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="s" id="review"><div class="wrap">
+<div class="sh"><div><div class="over">Für Ihre Sicherheitsprüfung</div><h2 class="disp h2" style="margin-top:16px">Was Sie von uns brauchen.<br>Und was nicht.</h2></div><p>Weil die sensiblen Inhalte uns nie erreichen, entfällt für sie ein großer Teil der üblichen Lieferanten-Checkliste. Einige Punkte bleiben.</p></div>
+<div class="need">
+<div class="card ok"><span class="tag">Für Prompt-Inhalte nicht nötig</span><h3>Kein Vertrauen in unsere Cloud für den sensiblen Teil</h3><ul><li><b>Keine Überwachung einzelner Mitarbeitender über uns.</b> Das zentrale Dashboard zeigt eine anonyme Zusammenfassung, die sich keinen einzelnen Personen zuordnen lässt.</li><li><b>Kein Auftragsverarbeitungsvertrag für Prompt-Inhalte.</b> Wir erhalten sie nie, also verarbeiten wir sie auch nicht in Ihrem Auftrag.</li><li><b>Keine Frage nach dem Speicherort bei Fairwall AI.</b> Bei uns liegt keine Kopie von Prompts oder Originalwerten.</li><li><b>Keine Schlüsselübergabe.</b> Die Zuordnung, mit der sich Platzhalter zurückübersetzen ließen, bleibt auf dem Gerät.</li></ul></div>
+<div class="card todo"><span class="tag">Trotzdem prüfen</span><h3>Wo Ihre eigenen Kontrollen weiter zählen</h3><ul><li><b>Ihr Vertrag mit dem KI-Anbieter.</b> Der bereinigte Prompt geht dorthin, und dessen Bedingungen gelten dafür.</li><li><b>Zentrales Dashboard.</b> Betreiben Sie es auf eigenen Servern oder in unserer EU-Cloud. Es erhält nur die anonyme Zusammenfassung; für die gehostete Variante steht ein AVV nach Art. 28 DSGVO zur Verfügung.</li><li><b>Endgerätesicherheit.</b> Lokaler Schutz ist nur so stark wie das Gerät, auf dem er läuft: Geräte verwaltet und aktuell halten.</li><li><b>Erkennungsregeln.</b> Die Erkennung schlägt vor, Menschen entscheiden. Legen Sie im Team fest, was immer geschwärzt werden muss.</li></ul></div>
+</div>
+</div></section>
+
+<section class="s" id="measures" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><div class="over">Bestehende Maßnahmen</div><h2 class="disp h2" style="margin-top:16px">Wie wir das<br>Versprechen absichern.</h2></div><p>Unsere technischen und organisatorischen Maßnahmen sind in einem Datenschutz- und Sicherheitskonzept dokumentiert.</p></div>
+<div class="meas"><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg></div><h3>Lokale Verarbeitung</h3><p>Erkennung, Schwärzung und Wiederherstellung laufen auf dem Gerät. Für den Schutz eines Prompts wird nie die Cloud gebraucht.</p></div><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14.5 2 2 4-4"/></svg></div><h3>Signierte Software</h3><p>Jede Version wird über Microsoft Azure digital signiert. So können Sie prüfen, dass die installierte Version von uns stammt und unverändert ist.</p></div><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div><h3>Datenminimierung</h3><p>Das zentrale Dashboard erhält Zählerstände, nie Inhalte und nie Aufzeichnungen über einzelne Nutzer.</p></div><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="6.5" rx="1.5"/><rect x="3.5" y="13.5" width="17" height="6.5" rx="1.5"/><path d="M7.5 7.25h.01M7.5 16.75h.01"/></svg></div><h3>EU-Hosting oder On-Prem</h3><p>Das zentrale Dashboard läuft auf Microsoft Azure in der EU oder, wenn Sie möchten, auf Ihren eigenen Servern.</p></div><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20.5 20.5-4.9-4.9"/><path d="M8.5 11h5M11 8.5v5"/></svg></div><h3>Audit auf zwei Ebenen</h3><p>Jeder Computer führt lokal einen vollständigen forensischen Audit-Trail. Die zentrale Ansicht erhält nur eine anonyme Zusammenfassung. Nachweis auf dem Gerät, Überblick für das Unternehmen.</p></div><div class="card"><div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h3"/></svg></div><h3>Dokumentierte TOMs</h3><p>Ein schriftliches Datenschutz- und Sicherheitskonzept beschreibt unsere technischen und organisatorischen Maßnahmen.</p></div></div>
+</div></section>
+
+<section class="s" id="roadmap" style="padding-top:0"><div class="wrap">
+<div class="sh"><div><div class="over">Roadmap für Nachweise</div><h2 class="disp h2" style="margin-top:16px">Verlassen Sie sich<br>nicht nur auf uns.</h2></div><p>Wir verkaufen ein Sicherheitsversprechen. Es soll unabhängig überprüfbar sein, nicht nur behauptet.</p></div>
+<div class="road"><div><div class="w">Erledigt</div><h3>Jetzt</h3><ul><li><b>Datenschutz- &amp; Sicherheitskonzept<span class="st done">Erledigt</span></b><span>Technische und organisatorische Maßnahmen dokumentiert.</span></li></ul></div><div><div class="w">Kurzfristig</div><h3>Als Nächstes</h3><ul><li><b>Unabhängiger Penetrationstest<span class="st go">Geplant</span></b><span>Externe Tester prüfen das Kernversprechen, inklusive Netzwerkverkehr von App und Plug-in: Sensible Informationen dürfen das Gerät nicht verlassen.</span></li></ul></div><div><div class="w">Mittelfristig</div><h3>Später</h3><ul><li><b>ISMS nach ISO 27001<span class="st go">Begonnen</span></b><span>Der Aufbau eines Informationssicherheits-Managementsystems hat begonnen. Eine Zertifizierung folgt, wo Kunden sie verlangen.</span></li></ul></div></div>
+</div></section>
+
+<section class="dk cta"><div class="wrap">
+<h2 class="disp">Brauchen Sie es<br>schriftlich für <span class="g">Ihre Prüfung?</span></h2>
+<p class="muted" style="font-size:18px;line-height:1.6;max-width:560px;margin:28px 0 0">Buchen Sie einen Termin. Wir gehen den Ablauf mit Ihrem Sicherheitsteam an Ihrem eigenen Anwendungsfall durch.</p>
+<div class="ctas"><a class="btn btn-g" href="/book-demo">Demo buchen</a><a class="btn btn-o" href="/contact">Kontakt</a></div>
+</div></section>
+</main>
+
+<footer class="dk"><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="/de"><img src="/assets/logo-mark-new.png" alt=""><span>F<span class="g">ai</span>rwall <span class="g">AI</span></span></a><p style="margin:16px 0 0;line-height:1.55;max-width:280px">Privacy in the Age of AI. Ein Produkt der Data Dynamics AI FlexCo.</p><p style="margin:12px 0 0;line-height:1.5">Biraghigasse 33, 1130 Wien, Austria</p></div>
+<div><h4>Produkt</h4><ul><li><a href="/de#try">Ausprobieren</a></li><li><a href="/de#why">Warum Fairwall AI</a></li><li><a href="/de#pricing">Preise</a></li><li><a href="/simulator">Simulator</a></li><li><a href="/book-demo">Demo buchen</a></li></ul></div>
+<div><h4>Vertrauen</h4><ul><li><a href="/de/security">Security &amp; Trust</a></li><li><a href="/privacy#de">Datenschutzerklärung</a></li><li><a href="/terms">AGB</a></li><li><a href="/impressum">Impressum</a></li></ul></div>
+<div><h4>Unternehmen</h4><ul><li><a href="/insights">Insights</a></li><li><a href="/contact">Kontakt</a></li><li><a href="#" data-cookie-settings>Cookie-Einstellungen</a></li><li><a href="/security">English</a></li></ul></div>
+</div>
+<div class="fbot"><span>© 2026 F<span class="g">ai</span>rwall <span class="g">AI</span> · Data Dynamics AI FlexCo, Vienna</span><a href="mailto:juan@ddynamics.ai">juan@ddynamics.ai</a></div>
+</div></footer>
+
+<script>(function(){var n=document.getElementById('nav'),b=n&&n.querySelector('.mtog');if(!b)return;
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});
+n.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})});})();</script>
+</body>
+</html>

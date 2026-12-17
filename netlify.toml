@@ -40,6 +40,27 @@
   from = "/simulator"
   to = "/simulator.html"
   status = 200
+# Security & Trust (DE) and privacy aliases
+[[redirects]]
+  from = "/de/security"
+  to = "/security-de.html"
+  status = 200
+[[redirects]]
+  from = "/de/security/"
+  to = "/security-de.html"
+  status = 200
+[[redirects]]
+  from = "/security-de"
+  to = "/de/security"
+  status = 301
+[[redirects]]
+  from = "/datenschutz"
+  to = "/privacy"
+  status = 301
+[[redirects]]
+  from = "/sicherheit"
+  to = "/de/security"
+  status = 301
 [[redirects]]
   from = "/en"
   to = "/"
