@@ -9,7 +9,7 @@
 /security-de     /de/security        301
 /datenschutz     /privacy            301
 /sicherheit      /de/security        301
-/en            /index.html      200
-/demo          /book-demo.html  301
+/en            /                301
+/demo          /book-demo       301
 /pricing       /#pricing        301
 /netlify/*       /404              404!
